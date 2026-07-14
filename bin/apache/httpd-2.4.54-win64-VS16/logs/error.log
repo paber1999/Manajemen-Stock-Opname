@@ -1,0 +1,309 @@
+[Wed Apr 08 12:00:27.704309 2026] [mpm_winnt:notice] [pid 1608:tid 416] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.1.10 configured -- resuming normal operations
+[Wed Apr 08 12:00:27.704309 2026] [mpm_winnt:notice] [pid 1608:tid 416] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Wed Apr 08 12:00:27.704309 2026] [core:notice] [pid 1608:tid 416] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Wed Apr 08 12:00:27.713271 2026] [mpm_winnt:notice] [pid 1608:tid 416] AH00418: Parent: Created child process 10648
+Apache server restarting...
+2026] [mpm_winnt:notice] [pid 10648:tid 412] AH00354: Child: Starting 64 worker threads.
+[Wed Apr 08 12:00:42.076285 2026] [mpm_winnt:notice] [pid 1608:tid 416] AH00424: Parent: Received restart signal -- Restarting the server.
+[Wed Apr 08 12:00:42.117075 2026] [mpm_winnt:notice] [pid 1608:tid 416] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.1.10 configured -- resuming normal operations
+[Wed Apr 08 12:00:42.117075 2026] [mpm_winnt:notice] [pid 1608:tid 416] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Wed Apr 08 12:00:42.117075 2026] [core:notice] [pid 1608:tid 416] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Wed Apr 08 12:00:42.122072 2026] [mpm_winnt:notice] [pid 1608:tid 416] AH00418: Parent: Created child process 27276
+Apache server restarting...
+2026] [mpm_winnt:notice] [pid 27276:tid 444] AH00354: Child: Starting 64 worker threads.
+[Wed Apr 08 12:00:44.083045 2026] [mpm_winnt:notice] [pid 10648:tid 412] AH00364: Child: All worker threads have exited.
+[Wed Apr 08 12:00:44.774792 2026] [mpm_winnt:notice] [pid 1608:tid 416] AH00424: Parent: Received restart signal -- Restarting the server.
+[Wed Apr 08 12:00:44.814463 2026] [mpm_winnt:notice] [pid 1608:tid 416] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.1.10 configured -- resuming normal operations
+[Wed Apr 08 12:00:44.814463 2026] [mpm_winnt:notice] [pid 1608:tid 416] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Wed Apr 08 12:00:44.814463 2026] [core:notice] [pid 1608:tid 416] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Wed Apr 08 12:00:44.820234 2026] [mpm_winnt:notice] [pid 1608:tid 416] AH00418: Parent: Created child process 7468
+Apache server restarting...
+[Wed Apr 08 12:00:45.418521 2026] [mpm_winnt:notice] [pid 1608:tid 416] AH00424: Parent: Received restart signal -- Restarting the server.
+[Wed Apr 08 12:00:45.466334 2026] [mpm_winnt:notice] [pid 1608:tid 416] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.1.10 configured -- resuming normal operations
+[Wed Apr 08 12:00:45.466334 2026] [mpm_winnt:notice] [pid 1608:tid 416] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Wed Apr 08 12:00:45.466334 2026] [core:notice] [pid 1608:tid 416] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Wed Apr 08 12:00:45.469995 2026] [mpm_winnt:notice] [pid 1608:tid 416] AH00418: Parent: Created child process 3908
+[Wed Apr 08 12:00:45.780979 2026] [mpm_winnt:notice] [pid 7468:tid 400] AH00354: Child: Starting 64 worker threads.
+[Wed Apr 08 12:00:46.794339 2026] [mpm_winnt:notice] [pid 7468:tid 400] AH00364: Child: All worker threads have exited.
+[Wed Apr 08 12:00:46.794339 2026] [mpm_winnt:notice] [pid 3908:tid 408] AH00354: Child: Starting 64 worker threads.
+[Wed Apr 08 12:00:46.794339 2026] [mpm_winnt:notice] [pid 27276:tid 444] AH00364: Child: All worker threads have exited.
+[Wed Apr 15 17:49:24.409123 2026] [core:warn] [pid 9380:tid 388] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Apr 15 17:49:27.251879 2026] [mpm_winnt:notice] [pid 9380:tid 388] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.1.10 configured -- resuming normal operations
+[Wed Apr 15 17:49:27.251879 2026] [mpm_winnt:notice] [pid 9380:tid 388] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Wed Apr 15 17:49:27.252381 2026] [core:notice] [pid 9380:tid 388] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Wed Apr 15 17:49:27.259894 2026] [mpm_winnt:notice] [pid 9380:tid 388] AH00418: Parent: Created child process 10148
+Apache server restarting...
+2026] [mpm_winnt:notice] [pid 10148:tid 396] AH00354: Child: Starting 64 worker threads.
+[Wed Apr 15 17:49:28.104127 2026] [mpm_winnt:notice] [pid 9380:tid 388] AH00424: Parent: Received restart signal -- Restarting the server.
+[Wed Apr 15 17:49:28.146172 2026] [mpm_winnt:notice] [pid 9380:tid 388] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.1.10 configured -- resuming normal operations
+[Wed Apr 15 17:49:28.146172 2026] [mpm_winnt:notice] [pid 9380:tid 388] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Wed Apr 15 17:49:28.146172 2026] [core:notice] [pid 9380:tid 388] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Wed Apr 15 17:49:28.152083 2026] [mpm_winnt:notice] [pid 9380:tid 388] AH00418: Parent: Created child process 4360
+[Wed Apr 15 17:49:29.127740 2026] [mpm_winnt:notice] [pid 4360:tid 176] AH00354: Child: Starting 64 worker threads.
+[Wed Apr 15 17:49:30.142820 2026] [mpm_winnt:notice] [pid 10148:tid 396] AH00364: Child: All worker threads have exited.
+[Sun Apr 26 20:50:57.924930 2026] [core:warn] [pid 36096:tid 404] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun Apr 26 20:50:58.611873 2026] [mpm_winnt:notice] [pid 36096:tid 404] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.1.10 configured -- resuming normal operations
+[Sun Apr 26 20:50:58.611873 2026] [mpm_winnt:notice] [pid 36096:tid 404] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Sun Apr 26 20:50:58.611873 2026] [core:notice] [pid 36096:tid 404] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Sun Apr 26 20:50:58.616128 2026] [mpm_winnt:notice] [pid 36096:tid 404] AH00418: Parent: Created child process 17008
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 17008:tid 400] AH00354: Child: Starting 64 worker threads.
+[Sun Apr 26 20:57:29.086613 2026] [mpm_winnt:notice] [pid 36096:tid 404] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun Apr 26 20:57:31.104583 2026] [mpm_winnt:notice] [pid 17008:tid 400] AH00364: Child: All worker threads have exited.
+[Sun Apr 26 20:58:21.001242 2026] [core:warn] [pid 26024:tid 412] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun Apr 26 20:58:21.070788 2026] [mpm_winnt:notice] [pid 26024:tid 412] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.1.10 configured -- resuming normal operations
+[Sun Apr 26 20:58:21.070788 2026] [mpm_winnt:notice] [pid 26024:tid 412] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Sun Apr 26 20:58:21.070788 2026] [core:notice] [pid 26024:tid 412] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Sun Apr 26 20:58:21.081764 2026] [mpm_winnt:notice] [pid 26024:tid 412] AH00418: Parent: Created child process 20332
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 20332:tid 408] AH00354: Child: Starting 64 worker threads.
+[Sun Apr 26 21:01:38.969700 2026] [mpm_winnt:notice] [pid 26024:tid 412] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun Apr 26 21:01:40.998253 2026] [mpm_winnt:notice] [pid 20332:tid 408] AH00364: Child: All worker threads have exited.
+[Sun Apr 26 21:09:50.702056 2026] [core:warn] [pid 7260:tid 436] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun Apr 26 21:09:54.675770 2026] [mpm_winnt:notice] [pid 7260:tid 436] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Sun Apr 26 21:09:54.675770 2026] [mpm_winnt:notice] [pid 7260:tid 436] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Sun Apr 26 21:09:54.675770 2026] [core:notice] [pid 7260:tid 436] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Sun Apr 26 21:09:54.679992 2026] [mpm_winnt:notice] [pid 7260:tid 436] AH00418: Parent: Created child process 22280
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 22280:tid 384] AH00354: Child: Starting 64 worker threads.
+[Sun Apr 26 21:14:31.392805 2026] [mpm_winnt:notice] [pid 7260:tid 436] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun Apr 26 21:14:33.409096 2026] [mpm_winnt:notice] [pid 22280:tid 384] AH00364: Child: All worker threads have exited.
+[Sun May 03 18:34:12.567321 2026] [core:warn] [pid 10144:tid 184] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun May 03 18:34:24.586595 2026] [mpm_winnt:notice] [pid 10144:tid 184] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Sun May 03 18:34:24.586595 2026] [mpm_winnt:notice] [pid 10144:tid 184] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Sun May 03 18:34:24.586595 2026] [core:notice] [pid 10144:tid 184] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Sun May 03 18:34:24.596708 2026] [mpm_winnt:notice] [pid 10144:tid 184] AH00418: Parent: Created child process 41516
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 41516:tid 384] AH00354: Child: Starting 64 worker threads.
+[Sun May 03 18:59:45.616475 2026] [mpm_winnt:notice] [pid 10144:tid 184] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun May 03 18:59:47.639908 2026] [mpm_winnt:notice] [pid 41516:tid 384] AH00364: Child: All worker threads have exited.
+[Sun May 10 12:18:30.864605 2026] [core:warn] [pid 8:tid 420] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun May 10 12:18:35.120047 2026] [mpm_winnt:notice] [pid 8:tid 420] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Sun May 10 12:18:35.120047 2026] [mpm_winnt:notice] [pid 8:tid 420] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Sun May 10 12:18:35.120047 2026] [core:notice] [pid 8:tid 420] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Sun May 10 12:18:35.127391 2026] [mpm_winnt:notice] [pid 8:tid 420] AH00418: Parent: Created child process 9904
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 9904:tid 376] AH00354: Child: Starting 64 worker threads.
+[Sun May 10 12:18:49.094046 2026] [mpm_winnt:notice] [pid 8:tid 420] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun May 10 12:18:51.099620 2026] [mpm_winnt:notice] [pid 9904:tid 376] AH00364: Child: All worker threads have exited.
+[Sun May 10 12:26:22.652961 2026] [core:warn] [pid 2408:tid 376] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun May 10 12:26:25.037884 2026] [mpm_winnt:notice] [pid 2408:tid 376] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Sun May 10 12:26:25.037884 2026] [mpm_winnt:notice] [pid 2408:tid 376] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Sun May 10 12:26:25.037884 2026] [core:notice] [pid 2408:tid 376] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Sun May 10 12:26:25.043890 2026] [mpm_winnt:notice] [pid 2408:tid 376] AH00418: Parent: Created child process 14804
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 14804:tid 372] AH00354: Child: Starting 64 worker threads.
+[Sun May 10 12:36:45.360315 2026] [mpm_winnt:notice] [pid 2408:tid 376] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun May 10 12:36:47.379651 2026] [mpm_winnt:notice] [pid 14804:tid 372] AH00364: Child: All worker threads have exited.
+[Mon May 11 10:39:17.343428 2026] [core:warn] [pid 8328:tid 400] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon May 11 10:39:19.559485 2026] [mpm_winnt:notice] [pid 8328:tid 400] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Mon May 11 10:39:19.559485 2026] [mpm_winnt:notice] [pid 8328:tid 400] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Mon May 11 10:39:19.559485 2026] [core:notice] [pid 8328:tid 400] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Mon May 11 10:39:19.559485 2026] [mpm_winnt:notice] [pid 8328:tid 400] AH00418: Parent: Created child process 16040
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 16040:tid 388] AH00354: Child: Starting 64 worker threads.
+[Mon May 11 12:42:09.330553 2026] [mpm_winnt:notice] [pid 8328:tid 400] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon May 11 12:42:11.350878 2026] [mpm_winnt:notice] [pid 16040:tid 388] AH00364: Child: All worker threads have exited.
+[Mon May 11 12:42:11.417518 2026] [mpm_winnt:notice] [pid 8328:tid 400] AH00430: Parent: Child process 16040 exited successfully.
+[Tue May 12 12:56:29.021535 2026] [mpm_winnt:notice] [pid 16108:tid 424] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Tue May 12 12:56:29.021535 2026] [mpm_winnt:notice] [pid 16108:tid 424] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Tue May 12 12:56:29.021535 2026] [core:notice] [pid 16108:tid 424] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Tue May 12 12:56:29.027935 2026] [mpm_winnt:notice] [pid 16108:tid 424] AH00418: Parent: Created child process 12456
+Apache server restarting...
+2026] [mpm_winnt:notice] [pid 12456:tid 372] AH00354: Child: Starting 64 worker threads.
+[Tue May 12 12:56:37.876884 2026] [mpm_winnt:notice] [pid 16108:tid 424] AH00424: Parent: Received restart signal -- Restarting the server.
+[Tue May 12 12:56:39.887130 2026] [mpm_winnt:notice] [pid 12456:tid 372] AH00364: Child: All worker threads have exited.
+[Tue May 12 12:56:40.173385 2026] [mpm_winnt:notice] [pid 16108:tid 424] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Tue May 12 12:56:40.173385 2026] [mpm_winnt:notice] [pid 16108:tid 424] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Tue May 12 12:56:40.173385 2026] [core:notice] [pid 16108:tid 424] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Tue May 12 12:56:40.174840 2026] [mpm_winnt:notice] [pid 16108:tid 424] AH00418: Parent: Created child process 15056
+[Tue May 12 12:56:42.061452 2026] [mpm_winnt:notice] [pid 15056:tid 372] AH00354: Child: Starting 64 worker threads.
+[Wed May 13 16:09:50.462876 2026] [core:warn] [pid 672:tid 400] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed May 13 16:09:53.227747 2026] [mpm_winnt:notice] [pid 672:tid 400] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Wed May 13 16:09:53.227747 2026] [mpm_winnt:notice] [pid 672:tid 400] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Wed May 13 16:09:53.227747 2026] [core:notice] [pid 672:tid 400] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Wed May 13 16:09:53.233206 2026] [mpm_winnt:notice] [pid 672:tid 400] AH00418: Parent: Created child process 17992
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 17992:tid 376] AH00354: Child: Starting 64 worker threads.
+[Wed May 13 16:27:58.792557 2026] [mpm_winnt:notice] [pid 672:tid 400] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed May 13 16:28:00.811265 2026] [mpm_winnt:notice] [pid 17992:tid 376] AH00364: Child: All worker threads have exited.
+[Wed May 13 16:28:00.884512 2026] [mpm_winnt:notice] [pid 672:tid 400] AH00430: Parent: Child process 17992 exited successfully.
+[Fri May 15 22:59:22.515544 2026] [mpm_winnt:notice] [pid 13840:tid 404] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Fri May 15 22:59:22.516050 2026] [mpm_winnt:notice] [pid 13840:tid 404] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Fri May 15 22:59:22.516050 2026] [core:notice] [pid 13840:tid 404] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Fri May 15 22:59:22.522051 2026] [mpm_winnt:notice] [pid 13840:tid 404] AH00418: Parent: Created child process 18760
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 18760:tid 412] AH00354: Child: Starting 64 worker threads.
+[Fri May 15 23:44:38.859120 2026] [mpm_winnt:notice] [pid 13840:tid 404] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Fri May 15 23:44:40.881142 2026] [mpm_winnt:notice] [pid 18760:tid 412] AH00364: Child: All worker threads have exited.
+[Fri May 15 23:44:40.931639 2026] [mpm_winnt:notice] [pid 13840:tid 404] AH00430: Parent: Child process 18760 exited successfully.
+[Sun May 17 12:13:06.897168 2026] [mpm_winnt:notice] [pid 20972:tid 420] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Sun May 17 12:13:06.897168 2026] [mpm_winnt:notice] [pid 20972:tid 420] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Sun May 17 12:13:06.897168 2026] [core:notice] [pid 20972:tid 420] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Sun May 17 12:13:06.897168 2026] [mpm_winnt:notice] [pid 20972:tid 420] AH00418: Parent: Created child process 17796
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 17796:tid 380] AH00354: Child: Starting 64 worker threads.
+[Sun May 17 12:16:33.875803 2026] [mpm_winnt:notice] [pid 20972:tid 420] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun May 17 12:16:35.895408 2026] [mpm_winnt:notice] [pid 17796:tid 380] AH00364: Child: All worker threads have exited.
+[Tue Jun 02 21:04:46.623763 2026] [core:warn] [pid 5672:tid 396] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Jun 02 21:04:49.902765 2026] [mpm_winnt:notice] [pid 5672:tid 396] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Tue Jun 02 21:04:49.902765 2026] [mpm_winnt:notice] [pid 5672:tid 396] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Tue Jun 02 21:04:49.902765 2026] [core:notice] [pid 5672:tid 396] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Tue Jun 02 21:04:49.907780 2026] [mpm_winnt:notice] [pid 5672:tid 396] AH00418: Parent: Created child process 6456
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 6456:tid 372] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 02 23:00:02.777206 2026] [mpm_winnt:notice] [pid 5672:tid 396] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 02 23:00:04.807054 2026] [mpm_winnt:notice] [pid 6456:tid 372] AH00364: Child: All worker threads have exited.
+[Tue Jun 02 23:00:04.930634 2026] [mpm_winnt:notice] [pid 5672:tid 396] AH00430: Parent: Child process 6456 exited successfully.
+[Wed Jun 03 21:41:47.808271 2026] [mpm_winnt:notice] [pid 21168:tid 376] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Wed Jun 03 21:41:47.808271 2026] [mpm_winnt:notice] [pid 21168:tid 376] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Wed Jun 03 21:41:47.808271 2026] [core:notice] [pid 21168:tid 376] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Wed Jun 03 21:41:47.808271 2026] [mpm_winnt:notice] [pid 21168:tid 376] AH00418: Parent: Created child process 13764
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 13764:tid 412] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 03 21:49:37.169319 2026] [mpm_winnt:notice] [pid 21168:tid 376] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 03 21:49:39.204421 2026] [mpm_winnt:notice] [pid 13764:tid 412] AH00364: Child: All worker threads have exited.
+[Sat Jun 06 22:02:08.781220 2026] [core:warn] [pid 25560:tid 376] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sat Jun 06 22:02:10.741943 2026] [mpm_winnt:notice] [pid 25560:tid 376] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Sat Jun 06 22:02:10.741943 2026] [mpm_winnt:notice] [pid 25560:tid 376] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Sat Jun 06 22:02:10.741943 2026] [core:notice] [pid 25560:tid 376] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Sat Jun 06 22:02:10.750092 2026] [mpm_winnt:notice] [pid 25560:tid 376] AH00418: Parent: Created child process 15548
+[Sat Jun 06 22:02:13.012459 2026] [mpm_winnt:notice] [pid 15548:tid 372] AH00354: Child: Starting 64 worker threads.
+[Thu Jun 11 21:57:37.220626 2026] [core:warn] [pid 9520:tid 404] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Jun 11 21:57:39.554845 2026] [mpm_winnt:notice] [pid 9520:tid 404] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Thu Jun 11 21:57:39.554845 2026] [mpm_winnt:notice] [pid 9520:tid 404] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Thu Jun 11 21:57:39.554845 2026] [core:notice] [pid 9520:tid 404] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Thu Jun 11 21:57:39.560019 2026] [mpm_winnt:notice] [pid 9520:tid 404] AH00418: Parent: Created child process 32256
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 32256:tid 372] AH00354: Child: Starting 64 worker threads.
+[Thu Jun 11 23:12:22.659112 2026] [mpm_winnt:notice] [pid 9520:tid 404] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Thu Jun 11 23:12:24.682505 2026] [mpm_winnt:notice] [pid 32256:tid 372] AH00364: Child: All worker threads have exited.
+[Wed Jun 17 10:08:22.761229 2026] [core:warn] [pid 16216:tid 376] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Jun 17 10:08:25.367279 2026] [mpm_winnt:notice] [pid 16216:tid 376] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Wed Jun 17 10:08:25.367279 2026] [mpm_winnt:notice] [pid 16216:tid 376] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Wed Jun 17 10:08:25.367279 2026] [core:notice] [pid 16216:tid 376] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Wed Jun 17 10:08:25.375115 2026] [mpm_winnt:notice] [pid 16216:tid 376] AH00418: Parent: Created child process 10508
+[Wed Jun 17 10:08:28.072050 2026] [mpm_winnt:notice] [pid 10508:tid 412] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 23 01:20:03.698366 2026] [core:warn] [pid 20764:tid 376] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Jun 23 01:20:06.538964 2026] [mpm_winnt:notice] [pid 20764:tid 376] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Tue Jun 23 01:20:06.538964 2026] [mpm_winnt:notice] [pid 20764:tid 376] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Tue Jun 23 01:20:06.538964 2026] [core:notice] [pid 20764:tid 376] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Tue Jun 23 01:20:06.546624 2026] [mpm_winnt:notice] [pid 20764:tid 376] AH00418: Parent: Created child process 14324
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 14324:tid 416] AH00354: Child: Starting 64 worker threads.
+[Tue Jun 23 18:27:13.019112 2026] [mpm_winnt:notice] [pid 20764:tid 376] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jun 23 18:27:15.054239 2026] [mpm_winnt:notice] [pid 14324:tid 416] AH00364: Child: All worker threads have exited.
+[Tue Jun 23 18:27:15.105896 2026] [mpm_winnt:notice] [pid 20764:tid 376] AH00430: Parent: Child process 14324 exited successfully.
+[Tue Jun 23 18:27:22.326035 2026] [mpm_winnt:notice] [pid 3648:tid 376] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Tue Jun 23 18:27:22.326815 2026] [mpm_winnt:notice] [pid 3648:tid 376] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Tue Jun 23 18:27:22.326815 2026] [core:notice] [pid 3648:tid 376] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Tue Jun 23 18:27:22.330883 2026] [mpm_winnt:notice] [pid 3648:tid 376] AH00418: Parent: Created child process 16184
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 16184:tid 396] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 24 02:23:22.339536 2026] [mpm_winnt:notice] [pid 3648:tid 376] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 24 02:23:24.356124 2026] [mpm_winnt:notice] [pid 16184:tid 396] AH00364: Child: All worker threads have exited.
+[Wed Jun 24 02:23:24.416941 2026] [mpm_winnt:notice] [pid 3648:tid 376] AH00430: Parent: Child process 16184 exited successfully.
+[Wed Jun 24 02:23:58.532134 2026] [mpm_winnt:notice] [pid 3600:tid 380] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Wed Jun 24 02:23:58.532134 2026] [mpm_winnt:notice] [pid 3600:tid 380] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Wed Jun 24 02:23:58.532134 2026] [core:notice] [pid 3600:tid 380] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Wed Jun 24 02:23:58.536019 2026] [mpm_winnt:notice] [pid 3600:tid 380] AH00418: Parent: Created child process 16640
+Apache server interrupted...
+[Wed Jun 24 02:24:00.679305 2026] [mpm_winnt:crit] [pid 16640:tid 372] (OS 109)The pipe has been ended.  : AH00404: Child: Unable to read socket data from parent
+[Wed Jun 24 02:24:05.081848 2026] [core:warn] [pid 10400:tid 384] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Jun 24 02:24:08.475082 2026] [mpm_winnt:notice] [pid 10400:tid 384] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Wed Jun 24 02:24:08.475082 2026] [mpm_winnt:notice] [pid 10400:tid 384] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Wed Jun 24 02:24:08.475082 2026] [core:notice] [pid 10400:tid 384] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Wed Jun 24 02:24:08.479732 2026] [mpm_winnt:notice] [pid 10400:tid 384] AH00418: Parent: Created child process 11068
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 11068:tid 196] AH00354: Child: Starting 64 worker threads.
+[Wed Jun 24 04:20:02.705921 2026] [mpm_winnt:notice] [pid 10400:tid 384] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Wed Jun 24 04:20:04.810441 2026] [mpm_winnt:notice] [pid 11068:tid 196] AH00364: Child: All worker threads have exited.
+[Sat Jul 04 09:10:19.306099 2026] [core:warn] [pid 18096:tid 400] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sat Jul 04 09:10:22.378496 2026] [mpm_winnt:notice] [pid 18096:tid 400] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Sat Jul 04 09:10:22.378496 2026] [mpm_winnt:notice] [pid 18096:tid 400] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Sat Jul 04 09:10:22.378496 2026] [core:notice] [pid 18096:tid 400] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Sat Jul 04 09:10:22.383501 2026] [mpm_winnt:notice] [pid 18096:tid 400] AH00418: Parent: Created child process 5680
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 5680:tid 372] AH00354: Child: Starting 64 worker threads.
+[Sun Jul 05 04:22:24.803926 2026] [mpm_winnt:notice] [pid 18096:tid 400] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun Jul 05 04:22:26.819550 2026] [mpm_winnt:notice] [pid 5680:tid 372] AH00364: Child: All worker threads have exited.
+[Sun Jul 05 04:22:32.403559 2026] [core:warn] [pid 13360:tid 388] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun Jul 05 04:22:35.328741 2026] [mpm_winnt:notice] [pid 13360:tid 388] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Sun Jul 05 04:22:35.328741 2026] [mpm_winnt:notice] [pid 13360:tid 388] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Sun Jul 05 04:22:35.328741 2026] [core:notice] [pid 13360:tid 388] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Sun Jul 05 04:22:35.333963 2026] [mpm_winnt:notice] [pid 13360:tid 388] AH00418: Parent: Created child process 21676
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 21676:tid 396] AH00354: Child: Starting 64 worker threads.
+[Sun Jul 05 04:53:43.948732 2026] [mpm_winnt:notice] [pid 13360:tid 388] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun Jul 05 04:53:45.960837 2026] [mpm_winnt:notice] [pid 21676:tid 396] AH00364: Child: All worker threads have exited.
+[Sun Jul 05 06:37:41.388980 2026] [core:warn] [pid 23220:tid 404] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun Jul 05 06:37:42.554808 2026] [mpm_winnt:notice] [pid 23220:tid 404] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Sun Jul 05 06:37:42.554808 2026] [mpm_winnt:notice] [pid 23220:tid 404] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Sun Jul 05 06:37:42.554808 2026] [core:notice] [pid 23220:tid 404] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Sun Jul 05 06:37:42.559878 2026] [mpm_winnt:notice] [pid 23220:tid 404] AH00418: Parent: Created child process 23896
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 23896:tid 424] AH00354: Child: Starting 64 worker threads.
+[Sun Jul 05 08:35:40.377045 2026] [mpm_winnt:notice] [pid 23220:tid 404] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Sun Jul 05 08:35:42.399067 2026] [mpm_winnt:notice] [pid 23896:tid 424] AH00364: Child: All worker threads have exited.
+[Sun Jul 05 08:35:42.456486 2026] [mpm_winnt:notice] [pid 23220:tid 404] AH00430: Parent: Child process 23896 exited successfully.
+[Mon Jul 06 03:04:00.361314 2026] [mpm_winnt:notice] [pid 8136:tid 376] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Mon Jul 06 03:04:00.361314 2026] [mpm_winnt:notice] [pid 8136:tid 376] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Mon Jul 06 03:04:00.361314 2026] [core:notice] [pid 8136:tid 376] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Mon Jul 06 03:04:00.366804 2026] [mpm_winnt:notice] [pid 8136:tid 376] AH00418: Parent: Created child process 19688
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 19688:tid 372] AH00354: Child: Starting 64 worker threads.
+[Mon Jul 06 07:22:36.061383 2026] [mpm_winnt:notice] [pid 8136:tid 376] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon Jul 06 08:01:54.022216 2026] [core:warn] [pid 15268:tid 376] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Jul 06 08:01:57.072914 2026] [mpm_winnt:notice] [pid 15268:tid 376] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Mon Jul 06 08:01:57.072914 2026] [mpm_winnt:notice] [pid 15268:tid 376] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Mon Jul 06 08:01:57.072914 2026] [core:notice] [pid 15268:tid 376] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Mon Jul 06 08:01:57.072914 2026] [mpm_winnt:notice] [pid 15268:tid 376] AH00418: Parent: Created child process 16952
+[Mon Jul 06 08:01:58.446241 2026] [mpm_winnt:notice] [pid 16952:tid 372] AH00354: Child: Starting 64 worker threads.
+[Mon Jul 06 18:53:05.474367 2026] [core:warn] [pid 19072:tid 376] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Jul 06 18:53:07.679630 2026] [mpm_winnt:notice] [pid 19072:tid 376] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Mon Jul 06 18:53:07.679630 2026] [mpm_winnt:notice] [pid 19072:tid 376] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Mon Jul 06 18:53:07.679630 2026] [core:notice] [pid 19072:tid 376] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Mon Jul 06 18:53:07.684630 2026] [mpm_winnt:notice] [pid 19072:tid 376] AH00418: Parent: Created child process 8456
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 8456:tid 412] AH00354: Child: Starting 64 worker threads.
+[Mon Jul 06 18:53:13.485171 2026] [mpm_winnt:notice] [pid 19072:tid 376] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon Jul 06 18:53:15.515724 2026] [mpm_winnt:notice] [pid 8456:tid 412] AH00364: Child: All worker threads have exited.
+[Wed Jul 08 19:32:34.751637 2026] [core:warn] [pid 1980:tid 376] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Jul 08 19:32:37.041925 2026] [mpm_winnt:notice] [pid 1980:tid 376] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Wed Jul 08 19:32:37.041925 2026] [mpm_winnt:notice] [pid 1980:tid 376] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Wed Jul 08 19:32:37.041925 2026] [core:notice] [pid 1980:tid 376] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Wed Jul 08 19:32:37.046929 2026] [mpm_winnt:notice] [pid 1980:tid 376] AH00418: Parent: Created child process 13092
+[Wed Jul 08 19:32:39.162011 2026] [mpm_winnt:notice] [pid 13092:tid 372] AH00354: Child: Starting 64 worker threads.
+[Mon Jul 13 15:38:22.940840 2026] [core:warn] [pid 29288:tid 428] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Jul 13 15:38:26.757544 2026] [mpm_winnt:notice] [pid 29288:tid 428] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Mon Jul 13 15:38:26.757544 2026] [mpm_winnt:notice] [pid 29288:tid 428] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Mon Jul 13 15:38:26.757544 2026] [core:notice] [pid 29288:tid 428] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Mon Jul 13 15:38:26.766526 2026] [mpm_winnt:notice] [pid 29288:tid 428] AH00418: Parent: Created child process 29992
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 29992:tid 376] AH00354: Child: Starting 64 worker threads.
+[Mon Jul 13 16:05:17.324723 2026] [mpm_winnt:notice] [pid 29288:tid 428] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon Jul 13 16:05:19.336710 2026] [mpm_winnt:notice] [pid 29992:tid 376] AH00364: Child: All worker threads have exited.
+[Mon Jul 13 19:13:55.661208 2026] [core:warn] [pid 2224:tid 404] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Jul 13 19:13:58.428754 2026] [mpm_winnt:notice] [pid 2224:tid 404] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Mon Jul 13 19:13:58.428754 2026] [mpm_winnt:notice] [pid 2224:tid 404] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Mon Jul 13 19:13:58.428754 2026] [core:notice] [pid 2224:tid 404] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Mon Jul 13 19:13:58.438720 2026] [mpm_winnt:notice] [pid 2224:tid 404] AH00418: Parent: Created child process 9208
+[Mon Jul 13 19:13:59.800214 2026] [mpm_winnt:notice] [pid 9208:tid 376] AH00354: Child: Starting 64 worker threads.
+[Mon Jul 13 20:28:11.454979 2026] [core:warn] [pid 11292:tid 380] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Jul 13 20:30:58.074299 2026] [mpm_winnt:notice] [pid 11292:tid 380] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Mon Jul 13 20:30:58.074299 2026] [mpm_winnt:notice] [pid 11292:tid 380] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Mon Jul 13 20:30:58.074299 2026] [core:notice] [pid 11292:tid 380] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Mon Jul 13 20:30:58.081621 2026] [mpm_winnt:notice] [pid 11292:tid 380] AH00418: Parent: Created child process 24896
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 24896:tid 372] AH00354: Child: Starting 64 worker threads.
+[Mon Jul 13 20:47:30.615616 2026] [mpm_winnt:notice] [pid 11292:tid 380] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Mon Jul 13 20:47:32.644280 2026] [mpm_winnt:notice] [pid 24896:tid 372] AH00364: Child: All worker threads have exited.
+[Tue Jul 14 19:27:57.651576 2026] [core:warn] [pid 16132:tid 424] AH00098: pid file C:/laragon/bin/apache/httpd-2.4.54-win64-VS16/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Jul 14 19:28:14.089563 2026] [mpm_winnt:notice] [pid 16132:tid 424] AH00455: Apache/2.4.54 (Win64) OpenSSL/1.1.1q PHP/8.3.1 configured -- resuming normal operations
+[Tue Jul 14 19:28:14.089563 2026] [mpm_winnt:notice] [pid 16132:tid 424] AH00456: Apache Lounge VS16 Server built: Jun 22 2022 09:58:15
+[Tue Jul 14 19:28:14.089563 2026] [core:notice] [pid 16132:tid 424] AH00094: Command line: 'C:\\laragon\\bin\\apache\\httpd-2.4.54-win64-VS16\\bin\\httpd -d C:/laragon/bin/apache/httpd-2.4.54-win64-VS16'
+[Tue Jul 14 19:28:14.094818 2026] [mpm_winnt:notice] [pid 16132:tid 424] AH00418: Parent: Created child process 28936
+Apache server interrupted...
+026] [mpm_winnt:notice] [pid 28936:tid 372] AH00354: Child: Starting 64 worker threads.
+[Tue Jul 14 20:49:51.886254 2026] [mpm_winnt:notice] [pid 16132:tid 424] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+[Tue Jul 14 20:49:53.899929 2026] [mpm_winnt:notice] [pid 28936:tid 372] AH00364: Child: All worker threads have exited.
